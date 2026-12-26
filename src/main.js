@@ -164,7 +164,8 @@ function renderLesson() {
     const source = code?.textContent.trimEnd() || ''
     const runnable = language === 'javascript' || language === 'python' && !/\b(import|from)\s+(pandas|numpy|torch|fastapi|pydantic|httpx)/.test(source)
       || language === 'java' && /class Main\b/.test(source)
-      || language === 'sql' && /^EXPLAIN/i.test(source) && source.includes('appointments')
+      || language === 'sql' && (/^EXPLAIN/i.test(source) && source.includes('appointments')
+        || source.startsWith('-- Лаборатория'))
     if (runnable) {
       pre.replaceWith(editor(language, source))
     } else {
