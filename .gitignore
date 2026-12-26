@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.netlify/
+.netlify-tools/
+.npm-cache/
+uv-python/
+public/jvm/
+public/python/
+desktop.png
+mobile.png
+.env*
+*.pdf
+*.docx
+*.pptx
+

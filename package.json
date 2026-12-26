@@ -1,0 +1,23 @@
+{
+  "name": "clinic-engineering-course",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node prepare.mjs && vite",
+    "build": "node prepare.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "@tracecode/tracejvm": "^0.4.1",
+    "lucide": "^1.96.0",
+    "marked": "^18.4.4",
+    "playwright-core": "^1.66.1",
+    "pyodide": "^314.0.8",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}
+
